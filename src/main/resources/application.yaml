@@ -1,3 +1,16 @@
 spring:
   application:
     name: otp-auth
+
+  datasource:
+    url: jdbc:postgresql://localhost:5432/otp_auth
+    username: otp_auth
+    password: otp_auth
+
+  jpa:
+    hibernate:
+      ddl-auto: validate
+
+
+  flyway:
+    enabled: true
